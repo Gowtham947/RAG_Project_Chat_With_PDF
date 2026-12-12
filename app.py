@@ -25,7 +25,7 @@ st.markdown("""
 
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap'); 
 
-.stApp { background: #F7F8F6; } 
+.stApp { background: #FFFFFF; } 
 
 .stApp, .stApp p, .stApp label, .stApp input, .stApp textarea, .stApp button, .stApp li { 
 
@@ -33,7 +33,7 @@ st.markdown("""
 
     letter-spacing: -0.011em; 
 
-    color: #14211E; 
+    color: #0F172A; 
 
 } 
 
@@ -57,7 +57,7 @@ header[data-testid="stHeader"] { background: transparent; }
 
     display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: 0.02em; 
 
-    color: #0B6B3B; background: #DDF5E7; border: 1px solid #BFEBD2; 
+    color: #4F46E5; background: #EEF2FF; border: 1px solid #C7D2FE; 
 
     padding: 5px 12px; border-radius: 999px; margin-bottom: 18px; 
 
@@ -67,11 +67,11 @@ header[data-testid="stHeader"] { background: transparent; }
 
     font-family: 'Inter', sans-serif; font-size: 44px; font-weight: 700; 
 
-    letter-spacing: -0.035em; line-height: 1.08; color: #0F2E2A; margin: 0 0 12px; padding: 0; 
+    letter-spacing: -0.035em; line-height: 1.08; color: #0F172A; margin: 0 0 12px; padding: 0; 
 
 } 
 
-.hero p { font-size: 16.5px; line-height: 1.55; color: #5B6864; margin: 0 auto; max-width: 520px; } 
+.hero p { font-size: 16.5px; line-height: 1.55; color: #64748B; margin: 0 auto; max-width: 520px; } 
 
  
 
@@ -79,15 +79,15 @@ header[data-testid="stHeader"] { background: transparent; }
 
 .stat { 
 
-    background: #FFFFFF; border: 1px solid #E6EAE7; border-radius: 14px; padding: 14px 16px; 
+    background: #EEF2FF; border: 1px solid #E0E7FF; border-radius: 14px; padding: 14px 16px; 
 
-    box-shadow: 0 1px 2px rgba(16, 40, 34, 0.04); 
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05); 
 
 } 
 
-.stat .v { font-size: 22px; font-weight: 700; letter-spacing: -0.03em; color: #0F2E2A; line-height: 1.1; } 
+.stat .v { font-size: 22px; font-weight: 700; letter-spacing: -0.03em; color: #0F172A; line-height: 1.1; } 
 
-.stat .l { font-size: 12.5px; color: #6B7672; margin-top: 4px; } 
+.stat .l { font-size: 12.5px; color: #64748B; margin-top: 4px; } 
 
  
 
@@ -95,7 +95,7 @@ header[data-testid="stHeader"] { background: transparent; }
 
     font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; 
 
-    color: #6B7672; margin: 26px 0 10px; 
+    color: #64748B; margin: 26px 0 10px; 
 
 } 
 
@@ -105,7 +105,7 @@ header[data-testid="stHeader"] { background: transparent; }
 
 .q { 
 
-    background: #0F2E2A; color: #F2F7F4; padding: 12px 18px; border-radius: 18px 18px 4px 18px; 
+    background: #4F46E5; color: #FFFFFF; padding: 12px 18px; border-radius: 18px 18px 4px 18px; 
 
     font-size: 15.5px; line-height: 1.5; max-width: 80%; letter-spacing: -0.011em; 
 
@@ -113,15 +113,15 @@ header[data-testid="stHeader"] { background: transparent; }
 
 .a { 
 
-    background: #FFFFFF; border: 1px solid #E6EAE7; border-radius: 18px; padding: 18px 20px; 
+    background: #FFFFFF; border: 1px solid #E0E7FF; border-radius: 18px; padding: 18px 20px; 
 
-    box-shadow: 0 4px 16px rgba(16, 40, 34, 0.06); 
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.07); 
 
 } 
 
-.a .tag { font-size: 12px; font-weight: 600; letter-spacing: 0.02em; color: #0B6B3B; margin-bottom: 6px; } 
+.a .tag { font-size: 12px; font-weight: 600; letter-spacing: 0.02em; color: #4F46E5; margin-bottom: 6px; } 
 
-.a .txt { font-size: 16px; line-height: 1.6; color: #14211E; } 
+.a .txt { font-size: 16px; line-height: 1.6; color: #0F172A; } 
 
 .a.miss { background: #FFF8F2; border-color: #F6DCC8; } 
 
@@ -135,7 +135,7 @@ header[data-testid="stHeader"] { background: transparent; }
 
 .src { 
 
-    background: #FFFFFF; border: 1px solid #E6EAE7; border-radius: 12px; padding: 12px 14px; margin-bottom: 8px; 
+    background: #FFFFFF; border: 1px solid #E0E7FF; border-radius: 12px; padding: 12px 14px; margin-bottom: 8px; 
 
 } 
 
@@ -143,39 +143,39 @@ header[data-testid="stHeader"] { background: transparent; }
 
 .src .badge { 
 
-    font-size: 11.5px; font-weight: 600; color: #0B6B3B; background: #DDF5E7; 
+    font-size: 11.5px; font-weight: 600; color: #4F46E5; background: #EEF2FF; 
 
     padding: 3px 9px; border-radius: 999px; letter-spacing: 0.01em; 
 
 } 
 
-.src .badge.off { color: #6B7672; background: #EEF1EF; } 
+.src .badge.off { color: #64748B; background: #EEF2FF; } 
 
-.src .score { font-size: 12.5px; color: #6B7672; font-variant-numeric: tabular-nums; } 
+.src .score { font-size: 12.5px; color: #64748B; font-variant-numeric: tabular-nums; } 
 
-.src .bar { height: 5px; background: #EEF1EF; border-radius: 999px; overflow: hidden; margin-bottom: 10px; } 
+.src .bar { height: 5px; background: #EEF2FF; border-radius: 999px; overflow: hidden; margin-bottom: 10px; } 
 
-.src .bar span { display: block; height: 100%; background: linear-gradient(90deg, #3DDC84, #1FA463); border-radius: 999px; } 
+.src .bar span { display: block; height: 100%; background: linear-gradient(90deg, #4F46E5, #4F46E5); border-radius: 999px; } 
 
-.src .bar.off span { background: #C9D1CD; } 
+.src .bar.off span { background: #C7D2FE; } 
 
-.src .body { font-size: 14px; line-height: 1.55; color: #3E4B47; } 
+.src .body { font-size: 14px; line-height: 1.55; color: #334155; } 
 
  
 
-.chunk { background: #FFFFFF; border: 1px solid #E6EAE7; border-radius: 12px; padding: 12px 14px; margin-bottom: 8px; } 
+.chunk { background: #FFFFFF; border: 1px solid #E0E7FF; border-radius: 12px; padding: 12px 14px; margin-bottom: 8px; } 
 
-.chunk .n { font-size: 11.5px; font-weight: 600; color: #6B7672; letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 4px; } 
+.chunk .n { font-size: 11.5px; font-weight: 600; color: #64748B; letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 4px; } 
 
-.chunk .body { font-size: 14px; line-height: 1.55; color: #3E4B47; } 
+.chunk .body { font-size: 14px; line-height: 1.55; color: #334155; } 
 
  
 
 .empty { 
 
-    text-align: center; color: #6B7672; font-size: 14.5px; padding: 26px 18px 8px; 
+    text-align: center; color: #64748B; font-size: 14.5px; padding: 26px 18px 8px; 
 
-    border: 1px dashed #D5DCD8; border-radius: 16px; background: #FBFCFB; margin-top: 8px; 
+    border: 1px dashed #C7D2FE; border-radius: 16px; background: #F8FAFF; margin-top: 8px; 
 
 } 
 
@@ -187,39 +187,39 @@ header[data-testid="stHeader"] { background: transparent; }
 
 } 
 
-.foot { text-align: center; font-size: 12.5px; color: #8A9591; margin-top: 40px; letter-spacing: -0.005em; } 
+.foot { text-align: center; font-size: 12.5px; color: #64748B; margin-top: 40px; letter-spacing: -0.005em; } 
 
  
 
 div[data-testid="stExpander"] details { 
 
-    background: #FFFFFF; border: 1px solid #E6EAE7 !important; border-radius: 14px !important; 
+    background: #FFFFFF; border: 1px solid #E0E7FF !important; border-radius: 14px !important; 
 
 } 
 
-div[data-testid="stExpander"] summary p { font-size: 14px; font-weight: 500; color: #3E4B47; } 
+div[data-testid="stExpander"] summary p { font-size: 14px; font-weight: 500; color: #334155; } 
 
  
 
 .stButton, .stButton button, [data-testid="stElementContainer"]:has(.stButton) { width: 100% !important; } 
 
-.stButton > button { background: #FFFFFF; border: 1px solid #E6EAE7; border-radius: 12px; 
+.stButton > button { background: #FFFFFF; border: 1px solid #E0E7FF; border-radius: 12px; 
 
-    padding: 10px 14px; font-size: 14px; font-weight: 500; color: #14211E; 
+    padding: 10px 14px; font-size: 14px; font-weight: 500; color: #0F172A; 
 
-    box-shadow: 0 1px 2px rgba(16, 40, 34, 0.04); transition: all .15s ease; 
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05); transition: all .15s ease; 
 
 } 
 
-.stButton > button:hover { border-color: #3DDC84; color: #0B6B3B; background: #F4FCF7; } 
+.stButton > button:hover { border-color: #4F46E5; color: #4F46E5; background: #EEF2FF; } 
 
  
 
-[data-testid="stBottom"] > div, [data-testid="stBottomBlockContainer"] { background: #F7F8F6; } 
+[data-testid="stBottom"] > div, [data-testid="stBottomBlockContainer"] { background: #FFFFFF; } 
 
 [data-testid="stChatInput"] > div { 
 
-    background: #FFFFFF !important; border: 1px solid #DDE3DF !important; border-radius: 16px !important; 
+    background: #FFFFFF !important; border: 1px solid #C7D2FE !important; border-radius: 16px !important; 
 
     box-shadow: 0 6px 24px rgba(16, 40, 34, 0.08) !important; 
 
@@ -227,7 +227,7 @@ div[data-testid="stExpander"] summary p { font-size: 14px; font-weight: 500; col
 
 [data-testid="stChatInput"] > div:focus-within { 
 
-    border-color: #1FA463 !important; box-shadow: 0 0 0 4px rgba(61, 220, 132, 0.18) !important; 
+    border-color: #4F46E5 !important; box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.16) !important; 
 
 } 
 
@@ -237,11 +237,11 @@ div[data-testid="stExpander"] summary p { font-size: 14px; font-weight: 500; col
 
 [data-testid="stFileUploaderDropzone"] { 
 
-    background: #FFFFFF; border: 1.5px dashed #BFD9CB; border-radius: 16px; padding: 22px; 
+    background: #FFFFFF; border: 1.5px dashed #C7D2FE; border-radius: 16px; padding: 22px; 
 
 } 
 
-[data-testid="stFileUploaderDropzone"]:hover { border-color: #3DDC84; background: #F7FDF9; } 
+[data-testid="stFileUploaderDropzone"]:hover { border-color: #4F46E5; background: #F7FDF9; } 
 
 [data-testid="stFileUploaderDropzoneInstructions"] span, [data-testid="stFileUploaderDropzoneInstructions"] small { 
 
@@ -249,13 +249,13 @@ div[data-testid="stExpander"] summary p { font-size: 14px; font-weight: 500; col
 
 } 
 
-[data-testid="stFileUploader"] label p { font-size: 14px; font-weight: 600; color: #14211E; } 
+[data-testid="stFileUploader"] label p { font-size: 14px; font-weight: 600; color: #0F172A; } 
 
 .file-chip { 
 
-    display: inline-flex; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 500; color: #0B6B3B; 
+    display: inline-flex; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 500; color: #4F46E5; 
 
-    background: #DDF5E7; border: 1px solid #BFEBD2; padding: 6px 12px; border-radius: 999px; margin: 4px 0 14px; 
+    background: #EEF2FF; border: 1px solid #C7D2FE; padding: 6px 12px; border-radius: 999px; margin: 4px 0 14px; 
 
 } 
 
@@ -352,12 +352,10 @@ def ask(question, collection):
 If the answer is not in the notes, say "Not in your notes." 
 
  
-
 Notes: 
 
 {notes} 
 
- 
 
 Question: {question}""" 
 
@@ -599,4 +597,4 @@ if question:
 
 st.markdown('<div class="foot">Read → Cut → Store → Search → Ask · Built with RAG by Error Makes Clever</div>', 
 
-            unsafe_allow_html=True) 
+            unsafe_allow_html=True)
